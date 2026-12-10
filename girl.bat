@@ -2,6 +2,10 @@
 chcp 65001 >nul
 cd /d "%~dp0"
 title TRASHMIC - girl
-python trashmic.py --preset girl %*
+if exist "%~dp0trashmic.exe" (
+    "%~dp0trashmic.exe" --preset girl %*
+) else (
+    python "%~dp0trashmic.py" --preset girl %*
+)
 echo.
 pause

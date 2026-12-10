@@ -411,9 +411,16 @@ def _real_inputs(devs) -> list[int]:
     ]
 
 
+def _app_dir() -> Path:
+    """Папка программы: рядом с exe в сборке, рядом со скриптом при запуске из Python."""
+    if getattr(sys, "frozen", False):
+        return Path(sys.executable).resolve().parent
+    return Path(__file__).resolve().parent
+
+
 def _configured_input() -> str | None:
-    """mic.txt рядом со скриптом: первая непустая строка — часть имени микрофона."""
-    path = Path(__file__).with_name("mic.txt")
+    """mic.txt рядом со скриптом/exe: первая непустая строка — часть имени микрофона."""
+    path = _app_dir() / "mic.txt"
     try:
         if path.exists():
             for line in path.read_text(encoding="utf-8-sig").splitlines():
