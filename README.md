@@ -5,8 +5,10 @@
 дистошн, вой, шипение, наводка 50 Гц, случайные провисания и треск. Есть детский,
 женский и мужской пресеты (питч-шифт без изменения скорости речи).
 
-**Что нужно:** Windows, Python 3.10+, `pip install -r requirements.txt`,
-виртуальный кабель VB-Cable (шаг 1).
+**Что нужно:** Windows, Python 3.10+, виртуальный кабель VB-Cable (шаг 1).
+Зависимости ставятся один раз через `setup.bat` (или вручную:
+`pip install -r requirements.txt`). Готовый архив — в
+[Releases](https://github.com/Hakamori000/voice-changer-minimum/releases).
 
 ```
 микрофон → эффекты → CABLE Input ═╪═ CABLE Output → Discord видит это как микрофон
@@ -32,6 +34,9 @@ Discord не умеет брать звук из программы напрям
    но тогда запускай с `--output "VoiceMeeter Input"`.
 
 ## 2. Запустить
+
+Первый раз запусти **`setup.bat`** — он поставит `numpy` и `sounddevice`.
+Дальше — любой из ярлыков:
 
 Пять ярлыков:
 
