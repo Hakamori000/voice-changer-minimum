@@ -1,0 +1,6 @@
+# Скопируй этот файл в mic.txt и укажи часть имени микрофона.
+# Посмотреть устройства: python trashmic.py --list
+# Например:
+# USB AUDIO
+# fifine
+# Microphone

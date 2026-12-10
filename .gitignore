@@ -1,0 +1,12 @@
+# личные файлы и артефакты
+demo.wav
+mic.txt
+vbcable/
+run.log
+run.err
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
